@@ -1,0 +1,59 @@
+body{
+  background-color: hsla(200, 6%, 10%, 0.099);
+  font-family: 'Times New Roman', Times, serif;
+  width: vw;
+}
+
+form{
+  background-color: white;
+  box-shadow: 7px 7px 16px hsla(0, 0%, 0%, 0.453);
+  text-align: center;
+  border-radius: 10px;
+  border: 4px solid rgb(246, 186, 108);
+  width: 350px;
+  margin: auto;
+  margin-top: 50px;
+  padding: 30px;
+  
+}
+h1{
+  text-transform: uppercase;
+  color: rgba(236, 98, 23, 0.864);
+}
+label{
+  font-size: 1.5em;
+  font-weight: bold;
+  color: blueviolet;
+  
+}
+#textBox{
+  text-align: center;
+  font-size: 1.5em;
+  margin-bottom:20px ;
+  border: 2px solid blue ;
+  border-radius: 20px;
+  padding: 10px;
+  
+}
+#textBox:focus{
+background-color: rgba(0, 0, 0, 0.029);
+}
+button{
+  font-size: 1.5em;
+  margin-top: 20px;
+  border: 2px solid black;
+  background-color: rgba(101, 243, 243, 0.837);
+  border-radius: 30px;
+  cursor: pointer;
+  padding: 8px;
+}
+button:hover{
+  background-color: hsl(258, 65%, 46%);
+  box-shadow: 2px 2px 16px red;
+  color: white;
+
+}
+#result{
+  font-size: 2em;
+  text-transform: capitalize;
+}
